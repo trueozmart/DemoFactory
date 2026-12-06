@@ -428,3 +428,15 @@ a.service-card:hover .service-more::after { margin-left: 4px; }
 #hero { background: #000; }
 .header-quote { white-space: nowrap; }
 @media(max-width:767px) { .header-right .header-quote { display: none !important; } }
+
+/* Dec 2026: services section photo background */
+#hero .hero-logo { margin-bottom: 0; }
+#services { position: relative; background: #000 url('../images/services-bg-800.webp') center / cover no-repeat; }
+@media(min-width:800px) { #services { background-image: url('../images/services-bg.webp'); } }
+#services::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.6); pointer-events: none; }
+#services .section-inner { position: relative; z-index: 1; }
+#services .section-label, #services .section-title { color: #fff; }
+#services .section-label::before, #services .section-label::after { background: rgba(255,255,255,.5); }
+#services .section-sub { color: rgba(255,255,255,.85); }
+#services .btn-outline { color: #fff; border-color: #fff; }
+#services .btn-outline:hover { background: #fff; color: #0b0b0b; }
