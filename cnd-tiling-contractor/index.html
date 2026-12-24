@@ -87,11 +87,11 @@ section { padding: 4rem 1.25rem; scroll-margin-top: 68px; }
 /* ============ HERO - bottom-weighted gradient, larger type ============ */
 #hero { position: relative; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 0; }
 #hero { overflow: hidden; }
-.hero-bg { position: absolute; inset: -2%; background-image: url('images/hero-800.webp'); background-size: cover; background-position: center center; animation: heroDrift 26s ease-in-out infinite alternate; }
+.hero-bg { position: absolute; inset: -2%; background-image: url('images/hero-800.webp'); background-size: cover; background-position: center 62%; animation: heroDrift 26s ease-in-out infinite alternate; }
 @keyframes heroDrift { from { transform: scale(1); } to { transform: scale(1.07); } }
-@media(max-width:767px) { .hero-bg { background-position: 60% center; } }
+@media(max-width:767px) { .hero-bg { background-position: center center; } }
 @media(min-width:800px) { .hero-bg { background-image: url('images/hero.webp'); } }
-.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,14,26,.84) 0%, rgba(10,14,26,.44) 48%, rgba(10,14,26,.24) 100%); }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,14,26,.86) 0%, rgba(10,14,26,.54) 48%, rgba(10,14,26,.36) 100%); }
 /* Inset hairline frame - the one detail that makes the hero feel composed */
 /* Open at the bottom - the stats plinth rises out of it */
 #hero::after { content: ''; position: absolute; inset: 11px; border: 1px solid rgba(255,255,255,.15); border-bottom: none; pointer-events: none; z-index: 2; }
